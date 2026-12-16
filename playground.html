@@ -74,6 +74,31 @@
 <canvas id="workspace-scene" aria-label="Интерактивная комната: стол, кресло, техника, картины и кошка Сэми. Нажмите на предмет, чтобы запустить анимацию." tabindex="0"></canvas>
 <div class="scene-status" role="status"><span>Загружаю рабочее место…</span><button type="button" hidden>Попробовать снова</button></div>
 </section>
+<section class="image-slider" id="witcher-slider" aria-labelledby="witcher-title" aria-roledescription="карусель" data-image-slider>
+  <h2 id="witcher-title">Witcher’s companion</h2>
+  <p class="image-slider__description">UI-концепт приложения-компаньона по миру «Ведьмака».</p>
+  <div class="image-slider__track" id="witcher-slides" tabindex="0" aria-label="Изображения концепта. Используйте стрелки влево и вправо для переключения.">
+    <div class="image-slider__slide" role="group" aria-roledescription="слайд" aria-label="1 из 4 — Collection">
+      <img src="./assets/witcher/collection.webp" width="1600" height="1200" alt="Collection: коллекция трофеев и коготь кокатрикса в тёмном интерфейсе приложения." loading="lazy" decoding="async" draggable="false" />
+    </div>
+    <div class="image-slider__slide" role="group" aria-roledescription="слайд" aria-label="2 из 4 — Orders">
+      <img src="./assets/witcher/orders.webp" width="1600" height="1200" alt="Orders: список заказов в Велене и детальные изображения монет." loading="lazy" decoding="async" draggable="false" />
+    </div>
+    <div class="image-slider__slide" role="group" aria-roledescription="слайд" aria-label="3 из 4 — Contracts">
+      <img src="./assets/witcher/contracts.webp" width="1600" height="1200" alt="Contracts: ведьмачьи контракты, награды, трофей и запечатанное письмо." loading="lazy" decoding="async" draggable="false" />
+    </div>
+    <div class="image-slider__slide" role="group" aria-roledescription="слайд" aria-label="4 из 4 — Map">
+      <img src="./assets/witcher/map.webp" width="1600" height="1200" alt="Map: карта Велена и карточка контракта в замке Вроницы." loading="lazy" decoding="async" draggable="false" />
+    </div>
+  </div>
+  <div class="image-slider__pagination" role="group" aria-label="Выбрать слайд">
+    <button class="image-slider__bullet" type="button" aria-label="Слайд 1 — Collection" aria-controls="witcher-slides" aria-current="true"></button>
+    <button class="image-slider__bullet" type="button" aria-label="Слайд 2 — Orders" aria-controls="witcher-slides"></button>
+    <button class="image-slider__bullet" type="button" aria-label="Слайд 3 — Contracts" aria-controls="witcher-slides"></button>
+    <button class="image-slider__bullet" type="button" aria-label="Слайд 4 — Map" aria-controls="witcher-slides"></button>
+  </div>
+  <p class="image-slider__announcement" role="status" aria-live="polite" aria-atomic="true">Слайд 1 из 4 — Collection</p>
+</section>
 <a class="playground-back contact-cta__button contact-cta__button--telegram" href="./index.html">← Вернуться к портфолио</a>
 <section class="contact-cta playground-cta" aria-labelledby="playground-cta-title">
   <img class="contact-cta__star" src="./assets/cta-star.svg" width="688" height="688" alt="" aria-hidden="true" />

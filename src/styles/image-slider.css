@@ -1,0 +1,98 @@
+.image-slider {
+  margin-top: var(--section-gap);
+  scroll-margin-top: 160px;
+}
+
+.image-slider h2 {
+  margin: 0 0 12px;
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.image-slider__description {
+  margin: 0 0 24px;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.image-slider__track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: 16px;
+  background: #111;
+}
+
+.image-slider__track::-webkit-scrollbar { display: none; }
+
+.image-slider__slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.image-slider__slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+.image-slider__pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.image-slider__bullet {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  cursor: pointer;
+  transition: width 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.image-slider__bullet::after {
+  content: '';
+  width: calc(100% - 24px);
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-muted);
+  transition: background-color var(--transition);
+}
+
+.image-slider__bullet[aria-current] { width: 88px; }
+.image-slider__bullet[aria-current]::after { background: var(--color-text); }
+.image-slider__bullet:hover::after { background: var(--color-accent); }
+
+.image-slider__bullet:focus-visible,
+.image-slider__track:focus-visible {
+  outline: 2px solid var(--color-hero-accent);
+  outline-offset: 4px;
+}
+
+.image-slider__announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-slider__bullet,
+  .image-slider__bullet::after { transition: none; }
+}

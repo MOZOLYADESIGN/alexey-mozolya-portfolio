@@ -1,4 +1,5 @@
 import './main';
+import './image-slider';
 import { Application } from '@splinetool/runtime';
 
 const canvas = document.querySelector<HTMLCanvasElement>('#workspace-scene')!;
